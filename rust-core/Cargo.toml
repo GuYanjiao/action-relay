@@ -3,6 +3,7 @@ name = "action-relay-core"
 version = "0.1.0"
 edition = "2024"
 publish = false
+license-file = "../LICENSE"
 
 [lib]
 name = "action_relay_core"

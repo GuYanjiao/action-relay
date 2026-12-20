@@ -2,6 +2,7 @@
   "name": "action-relay-tools",
   "version": "0.4.4",
   "private": true,
+  "license": "SEE LICENSE IN LICENSE",
   "description": "Cloud build verification tools for Action Relay",
   "scripts": {
     "verify:pair": "node verify-pair.mjs"

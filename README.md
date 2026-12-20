@@ -1,5 +1,7 @@
 # Action Relay
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 用 Xiaomi Watch S4 遥控 DJI Osmo Action 4。Action Relay 通过 Android 手机中转，让你在手腕上开始、停止录像，拍摄照片、查看相机状态，并向相机发送手机 GPS 数据。
 
 [下载安装包](https://github.com/GuYanjiao/action-relay/releases/latest) · [使用与开发文档](docs/development.md) · [第三方说明](THIRD_PARTY_NOTICES.txt)
@@ -75,3 +77,7 @@ Xiaomi Watch S4  ←→  Android 手机  ←→  DJI Osmo Action 4
 - [自动版本与发布](docs/releasing.md)
 - [构建工作流](.github/workflows)
 - [DJI 官方 R SDK 示例](https://github.com/dji-sdk/Osmo-GPS-Controller-Demo)
+
+## 许可证
+
+本项目原创部分采用 [`MITNC-1.0`](LICENSE)（`LicenseRef-MITNC-1.0`）许可。第三方依赖与上游代码仍遵循 [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt) 中的原有许可。
